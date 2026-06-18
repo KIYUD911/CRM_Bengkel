@@ -1,4 +1,4 @@
-# ITERATION 1: COMPLETE IMPLEMENTATION GUIDE
+ ITERATION 1: COMPLETE IMPLEMENTATION GUIDE
 ## CV Masman Sejahtera - Integrated System Development
 
 ---

@@ -25,3 +25,8 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+/ssh_tunnel_url.txt
+/localtunnel_url.txt
+/start-ssh-tunnel.cjs
+/start-tunnel.cjs
+/start-tunnel.js
